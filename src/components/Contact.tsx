@@ -156,6 +156,7 @@ export default function Contact() {
               </div>
             ) : (
               <form ref={formRef} action={formAction} className="space-y-5">
+                <input type="text" name="website" defaultValue="" style={{ display: "none" }} tabIndex={-1} autoComplete="off" />
                 <div className="grid sm:grid-cols-2 gap-5">
                   <div>
                     <label

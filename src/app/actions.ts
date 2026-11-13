@@ -13,6 +13,9 @@ export async function sendContactEmail(
   _prevState: ContactState,
   formData: FormData
 ): Promise<ContactState> {
+  const honeypot = formData.get("website") as string;
+  if (honeypot) return { status: "success" };
+
   const name = formData.get("name") as string;
   const phone = formData.get("phone") as string;
   const email = formData.get("email") as string;
