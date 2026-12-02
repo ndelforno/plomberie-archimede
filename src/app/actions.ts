@@ -16,11 +16,13 @@ export async function sendContactEmail(
   const honeypot = formData.get("website") as string;
   if (honeypot) return { status: "success" };
 
+  const message = formData.get("message") as string;
+  if (message && /https?:\/\/|www\./i.test(message)) return { status: "success" };
+
   const name = formData.get("name") as string;
   const phone = formData.get("phone") as string;
   const email = formData.get("email") as string;
   const type = formData.get("type") as string;
-  const message = formData.get("message") as string;
 
   if (!name || !phone || !type || !message) {
     return { status: "error", message: "Champs obligatoires manquants." };
