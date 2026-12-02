@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://plomberie-archimede.vercel.app/sitemap.xml",
+    sitemap: "https://www.plomberie-archimede.fr/sitemap.xml",
   };
 }

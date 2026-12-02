@@ -1,9 +1,11 @@
 import type { MetadataRoute } from "next";
 
+const BASE = "https://www.plomberie-archimede.fr";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: "https://plomberie-archimede.vercel.app",
+      url: BASE,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 1,
